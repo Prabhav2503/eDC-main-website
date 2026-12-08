@@ -1,5 +1,6 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
 import { lazy, Suspense } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import Navbar from './components/navbar'
 import Footer from './components/footer'
 
@@ -43,6 +44,7 @@ function App() {
         </Routes>
         <Footer />
       </Suspense>
+      <Analytics />
     </div>
   )
 }
