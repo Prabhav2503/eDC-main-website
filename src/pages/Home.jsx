@@ -18,6 +18,7 @@ import nikhilsir from '../assets/nikhilsir.jpeg'
 import aloksir from '../assets/aloksir.jpeg'
 import lakshmisir from '../assets/lakshmisir.jpg'
 import edutechLife from '../assets/partners/edutech-life.png'
+import mediaPartner from '../assets/partners/media-partner.png'
 
 const INITIATIVES = [
   {
@@ -124,24 +125,43 @@ const Home = () => {
           <Reveal>
             <h2 className="section-title text-section text-ink text-left">Partners</h2>
           </Reveal>
-          <Reveal delay={0.08} className="mt-10 md:mt-12 flex flex-col items-center text-center">
-            <p className="text-[13px] font-medium uppercase tracking-[0.12em] text-muted">
-              Knowledge Partner
-            </p>
-            <a
-              href="https://www.edutechlife.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-4 inline-flex items-center transition-opacity duration-500 hover:opacity-80"
-            >
-              <img
-                src={edutechLife}
-                alt="EDUTECH LIFE"
-                loading="lazy"
-                decoding="async"
-                className="h-[5.5rem] w-auto object-contain md:h-24"
-              />
-            </a>
+          <Reveal delay={0.08} className="mt-10 md:mt-12 flex flex-col sm:flex-row items-center justify-center gap-12 sm:gap-20 md:gap-28 text-center">
+            <div className="flex flex-col items-center">
+              <p className="text-[13px] font-medium uppercase tracking-[0.12em] text-muted">
+                Knowledge Partner
+              </p>
+              <a
+                href="https://www.edutechlife.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex h-[5.5rem] md:h-24 items-center justify-center transition-opacity duration-500 hover:opacity-80"
+              >
+                <img
+                  src={edutechLife}
+                  alt="EDUTECH LIFE"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-full w-auto object-contain"
+                />
+              </a>
+            </div>
+            <div className="flex flex-col items-center">
+              <p className="text-[13px] font-medium uppercase tracking-[0.12em] text-muted">
+                Media Partner
+              </p>
+              <div className="mt-4 inline-flex h-[5.5rem] md:h-24 flex-col items-center justify-center gap-1.5">
+                <img
+                  src={mediaPartner}
+                  alt="Presence Films"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-14 w-auto object-contain md:h-16 brightness-0"
+                />
+                <span className="text-[15px] md:text-[17px] font-semibold uppercase tracking-[0.06em] leading-none text-black">
+                  Presence Films
+                </span>
+              </div>
+            </div>
           </Reveal>
         </div>
 
