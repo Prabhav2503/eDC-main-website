@@ -149,7 +149,12 @@ const Home = () => {
               <p className="text-[13px] font-medium uppercase tracking-[0.12em] text-muted">
                 Media Partner
               </p>
-              <div className="mt-4 inline-flex h-[5.5rem] md:h-24 flex-col items-center justify-center gap-1.5">
+              <a
+                href="https://x.com/presencefilms?s=11"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex h-[5.5rem] md:h-24 flex-col items-center justify-center gap-1.5 transition-opacity duration-500 hover:opacity-80"
+              >
                 <img
                   src={mediaPartner}
                   alt="Presence Films"
@@ -160,7 +165,7 @@ const Home = () => {
                 <span className="text-[15px] md:text-[17px] font-semibold uppercase tracking-[0.06em] leading-none text-black">
                   Presence Films
                 </span>
-              </div>
+              </a>
             </div>
           </Reveal>
         </div>
